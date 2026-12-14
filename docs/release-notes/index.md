@@ -156,4 +156,5 @@ Learn about the new features of each new release. This is useful for the evaluat
 - [Release Notes 5.6.1](https://help.geo2.com/release-notes/release-notes-5-6-1)
 - [Release Notes 5.7](https://help.geo2.com/release-notes/release-notes-5-7/)
 - [Release Notes 5.8](https://help.geo2.com/release-notes/release-notes-5-8)
+- [Release Notes 6.0](https://help.geo2.com/release-notes/release-notes-6-0)
 
