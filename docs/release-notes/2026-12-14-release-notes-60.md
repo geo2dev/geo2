@@ -10,7 +10,7 @@ description: "Geo2 documentation: Release Notes 6.0"
 
 Hub and mobile app:
 
-2026-12-15
+2026-12-16
 
 ## New Features
 
